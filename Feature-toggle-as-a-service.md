@@ -10,7 +10,7 @@ Feature toggle will have following properties
 * Description : Short description of toggle
 * groupName : Logical grouping of toggle
 * app : Application using feature toggle
-* enableOn : Default enablement date. After this date feature will be enabled for all clients
+* enableOn : Default enablement date. After this date feature will be enabled for all tenants
 
 
 # Feature toggle client
