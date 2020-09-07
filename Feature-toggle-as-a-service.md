@@ -21,12 +21,14 @@ Client can communicate with feature toggle service through sdk for
 * Fetching status of toggle for a tenant
 * Receive notification when toggle status change.
 
+# Jira integration
+Users  can configure the service to automatically pull features from Jira and create feature toggle in feature toggle service
 
 # Reporting, administration and Monitoring API
 
 ### Monitoring
 All the API will be monitored and metrics will be emitted using StatusD protocol.
 ### Reporting
-Reports around usage of feature per tenant can be viewed from administration UI.
-### Administartion
+API will be provided to fetch reports around usage of toggles per tenant.
+### Administration
 
