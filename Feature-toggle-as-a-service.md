@@ -22,5 +22,11 @@ Client can communicate with feature toggle service through sdk for
 * Receive notification when toggle status change.
 
 
-# Reporting and administration UI
+# Reporting, administration and Monitoring API
+
+### Monitoring
+All the API will be monitored and metrics will be emitted using StatusD protocol.
+### Reporting
+Reports around usage of feature per tenant can be viewed from administration UI.
+### Administartion
 
