@@ -31,4 +31,5 @@ All the API will be monitored and metrics will be emitted using StatusD protocol
 ### Reporting
 API will be provided to fetch reports around usage of toggles per tenant.
 ### Administration
+API will be provided for enabling, disabling, viewing of feature toggle status.
 
