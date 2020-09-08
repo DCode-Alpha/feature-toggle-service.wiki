@@ -1,5 +1,5 @@
 # Introduction
- Modernization and invocations in cloud ops has resulted in an organization opting for microservice architecture in which loosely coupled services can be deployed and scaled independently. Feature toggle as a service offers "feature toggle" as a service with multi-tenancy support with API for creation, querying, and administration of toggles.
+ Modernization and invocations in cloud ops has resulted in an organization opting for microservice architecture in which loosely coupled services can be deployed and scaled independently. Feature toggle service offers "feature toggle" as a service with multi-tenancy support with API for creation, querying, and administration of toggles.
 
 This can be used by other applications/micros service to control the feature roll-out per tenant.
 
